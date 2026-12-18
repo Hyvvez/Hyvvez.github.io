@@ -8,3 +8,13 @@ nav a{margin-left:1rem;color:var(--accent);text-decoration:none}nav a:first-chil
 a{color:var(--accent)}h1{line-height:1.2}
 .card{background:var(--card);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .card h2{margin:.2rem 0}.muted,footer{color:var(--muted);font-size:.9rem}
+a.card.prod{display:flex;gap:1rem;align-items:flex-start;color:var(--fg);text-decoration:none}
+a.card.prod img{border-radius:22%;flex:none}a.card.prod .more{color:var(--accent)}
+a.card.prod:hover{box-shadow:0 2px 10px rgba(0,0,0,.15)}
+table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid rgba(127,127,127,.25)}
+.hero{display:flex;gap:1.2rem;align-items:center;margin-top:1rem}.hero img{border-radius:22%}.hero h1{margin:0}.hero p{margin:.2rem 0 0;color:var(--muted);font-size:1.1rem}
+.badge{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:.25rem .8rem;font-size:.9rem;font-weight:600}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0}.shots figure{margin:0}
+.shots img{width:100%;height:auto;border-radius:18px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.shots figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:.4rem}
+dl dt{font-weight:600;margin-top:1rem}dl dd{margin:.2rem 0 0}
