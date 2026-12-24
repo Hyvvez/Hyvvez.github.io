@@ -1,73 +1,80 @@
 <!DOCTYPE html>
-<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pendlarkollen – Hyvvez</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="index.html">Hyvvez</a>
-<nav><a href="index.html">Start</a><a href="kontakt.html">Kontakt</a><a href="integritetspolicy.html">Integritetspolicy</a></nav></header><main>
-<div class="hero"><img src="bilder/pendlarkollen-ikon.png" alt="Pendlarkollens ikon, ett vitt tåg på blå botten" width="96" height="96"><div><h1>Pendlarkollen</h1><p>Widgeten som vet vart du ska</p></div></div>
-<p><a class="badge" href="https://apps.apple.com/se/app/pendlarkollen/id6849246538">Hämta i App Store · 29 kr</a></p>
-<p>Pendlarkollen är en widget som visar nästa avgångar mellan hemmet och jobbet, med förseningar och spår. Den är för dig som pendlar med tåg eller buss i Sverige.</p>
-<div class="shots">
-<figure><img src="bilder/pendlarkollen-1-hemma.jpg" alt="Widget med nästa tre resor mot Helsingborg C" width="603" height="1311" loading="lazy"><figcaption>Hemma visar den resan till jobbet</figcaption></figure>
-<figure><img src="bilder/pendlarkollen-2-jobbet.jpg" alt="Widget med nästa tre resor mot Malmö C, två av dem försenade" width="603" height="1311" loading="lazy"><figcaption>På jobbet visar den resan hem</figcaption></figure>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pendlarkollen – widgeten som vet vart du ska</title>
+<meta name="description" content="Pendlarkollen visar nästa avgångar mellan hemmet och jobbet direkt på hemskärmen, med förseningar och spår. För dig som pendlar med tåg eller buss i Sverige.">
+<link rel="canonical" href="https://hyvvez.github.io/pendlarkollen.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hyvvez">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Pendlarkollen">
+<meta property="og:description" content="Pendlarkollen visar nästa avgångar mellan hemmet och jobbet direkt på hemskärmen, med förseningar och spår. För dig som pendlar med tåg eller buss i Sverige.">
+<meta property="og:url" content="https://hyvvez.github.io/pendlarkollen.html">
+<meta property="og:image" content="https://hyvvez.github.io/bilder/og-pendlarkollen.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pendlarkollens widget med nästa tre resor">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6849246538">
+<link rel="icon" href="apple-touch-icon.png" type="image/png" sizes="180x180">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="typsnitt/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<a class="skip" href="#innehall">Hoppa till innehållet</a>
+
+<header class="top field blue"><a class="brand" href="index.html">Hyvvez</a><nav aria-label="Huvudmeny"><a href="index.html#appar">Appar</a><a href="kontakt.html">Kontakt</a><a href="integritetspolicy.html">Integritet</a></nav></header>
+<main id="innehall" tabindex="-1">
+<div class="field blue">
+<section class="hero"><div class="duo">
+<div><img src="bilder/pendlarkollen-ikon.webp" alt="Pendlarkollens ikon, ett vitt tåg på blå botten" width="512" height="512" class="icon"><h1>Pendlarkollen</h1><p class="lead">Widgeten som vet vart du ska. För dig som pendlar med tåg eller buss i Sverige.</p>
+<div class="act"><a href="https://apps.apple.com/se/app/pendlarkollen/id6849246538"><img src="bilder/app-store-sv.svg" alt="Hämta i App Store" width="168" height="56"></a><span>29 kr, engångsköp</span></div></div>
+<fieldset class="flip"><legend>Var är du?</legend>
+<div class="cards"><figure><img src="bilder/widget-hemma.webp" alt="Widget med nästa tre resor mot Helsingborg C" width="1047" height="493" fetchpriority="high"><figcaption>Hemma visar den resan till jobbet.</figcaption></figure>
+<figure><img src="bilder/widget-jobbet.webp" alt="Widget med nästa tre resor mot Malmö C, två av dem försenade" width="1047" height="493"><figcaption>På jobbet visar den resan hem.</figcaption></figure></div>
+<div class="seg"><label><input type="radio" name="plats" id="hemma" checked>Hemma</label><label><input type="radio" name="plats" id="jobbet">På jobbet</label></div>
+</fieldset></div></section></div>
+<section class="pad"><div class="split"><h2>Slipp slå upp samma resa varje dag</h2><p class="lead">Du som pendlar slår ofta upp samma resa flera gånger om dagen, och måste byta riktning varje gång. Pendlarkollen visar resan direkt på hemskärmen och byter riktning själv, efter var du är. Vill du inte dela din plats byter den efter klockslag.</p></div></section>
+<section class="pad flush"><div class="say wideimg">
+<div class="stage b"><img src="bilder/widget-stor.webp" alt="Stor widget med fem resor mot Malmö C" width="1047" height="1095" loading="lazy" class="rise big"></div>
+<div><h2>Förseningen syns i widgeten</h2><p class="lead">Du ser när nästa avgång går, hur lång resan är och vilket tåg eller vilken buss det gäller. Där uppgifterna finns ser du också förseningar, inställda avgångar och spår.</p></div></div></section>
+<section class="pad soft"><div class="two">
+<article class="tile"><h3>Säger till när du ska gå</h3><p>Bocka för den resa du tänker ta, så påminner appen dig när det är dags att gå. Den hörs av om resan blir sen, ställs in eller byter spår, och resan syns på låsskärmen.</p><div class="stage b"><img src="bilder/widget-dagens-resa.webp" alt="Ruta på låsskärmen med dagens resa: gå senast 21:58, tåget går 22:06 från spår 3a" width="558" height="153" loading="lazy" class="rise"></div></article>
+<article class="tile"><h3>En hållplats till som också duger</h3><p>Har du en hållplats till som du lika gärna går till, nära hemmet eller jobbet, visas resorna därifrån i samma widget. Den får sin egen gångtid.</p><div class="stage b"><img src="bilder/widget-extra-hallplats.webp" alt="Widget där resorna från en extra hållplats, Helsingborg C, är märkta med en nål och hållplatsens namn" width="525" height="247" loading="lazy" class="rise"></div></article>
+</div></section>
+<section class="pad"><div class="say">
+<div><h2>Du väljer vad som är bäst</h2><p class="lead">Komma iväg först, vara framme först eller få kortast resa. Du säger vad som är viktigast, och appen jämför resorna och visar den bästa.</p></div>
+<div class="stage b crop"><img src="bilder/pendlarkollen-jamfor.webp" alt="Appen visar att bästa resan till Malmö C går om 19 minuter och jämför den med andra resor" width="1005" height="1683" loading="lazy" class="rise"></div></div></section>
+<section class="pad"><div class="title"><h2>Och resten</h2></div><div class="facts"><div><h3>Hela Sverige</h3><p>Söker resor med tåg och buss i alla län.</p></div><div><h3>Flera storlekar</h3><p>Widgetar i tre storlekar på hemskärmen och i mindre format på låsskärmen.</p></div><div><h3>Flera pendlingar</h3><p>Till exempel två jobb, som växlar efter veckodag.</p></div><div><h3>Egen bytestid</h3><p>För hela resan eller för ett visst byte, med varning när ett byte är tajt.</p></div><div><h3>Hela resvägen</h3><p>Mellanwidgeten visar hela resvägen, med bytena, växelvis med spåret.</p></div><div><h3>Fyra språk</h3><p>Svenska, engelska, danska och tyska.</p></div></div></section>
+<section class="field blue pad"><div class="duo end">
+<div><p class="price">29 kr</p></div><div><h2>En gång. Sedan är den din.</h2><p class="lead">Ingen prenumeration, inga köp i appen och ingen reklam. Säljs först bara i Sverige.</p><div class="act"><a class="btn" href="https://apps.apple.com/se/app/pendlarkollen/id6849246538">Hämta i App Store</a></div></div></div></section>
+<section class="pad"><div class="split"><div><h2>Samlar inte in någon data</h2></div><div><p class="lead">Pendlarkollen samlar inte in någon data om dig. Den har inget konto, ingen reklam, ingen spårning och inget analysverktyg. Platsen är frivillig och används bara på enheten. <a href="integritetspolicy.html#pendlarkollen">Läs integritetspolicyn</a></p></div></div></section>
+<section class="pad soft" id="tackning"><div class="split"><div><h2>Täckning</h2><p class="lead">Pendlarkollen söker resor med tåg och buss i alla Sveriges län. Hur mycket aktuell information du får beror på vad trafikbolaget lämnar ut.</p></div>
+<div><table class="spec long"><tr><th scope="row">Förseningar och inställt för både tåg och buss</th><td>Skåne, Stockholm (SL), Uppsala, Östergötland, Jönköping, Kronoberg, Kalmar, Gotland (buss), Blekinge, Värmland, Örebro, Västmanland, Dalarna, Gävleborg och Västernorrland</td></tr><tr><th scope="row">Förseningar och inställt för tåg, bussar enligt tidtabell</th><td>Västra Götaland, Södermanland, Halland, Jämtland, Västerbotten och Norrbotten</td></tr><tr><th scope="row">Spår och lägen</th><td>Där trafikbolaget eller Trafikverket lämnar uppgiften</td></tr></table>
+<p class="small">Uppgifterna kommer från Trafiklab.se och Trafikverket. Saknas aktuella uppgifter för en resa visas tidtabellen.</p></div></div></section>
+<section class="pad"><div class="split"><h2>Det här behöver du</h2><table class="spec"><tr><th scope="row">iPhone</th><td>iOS 18 eller senare</td></tr><tr><th scope="row">iPad</th><td>iPadOS 18 eller senare</td></tr><tr><th scope="row">Widget</th><td>Hemskärmen och låsskärmen</td></tr><tr><th scope="row">Mac</th><td>Planerad</td></tr><tr><th scope="row">Pris</th><td>Engångsköp, 29 kr</td></tr></table></div></section>
+<section class="pad soft" id="support"><div class="split"><div><h2>Frågor och support</h2></div><div><div class="faq"><details><summary>Varför visar widgeten fel riktning?</summary><p>Kontrollera att både appen och widgeten får använda din plats. Utan plats byter widgeten riktning efter klockslag. Bytet kan också ta några minuter, eftersom iOS bestämmer när widgetar uppdateras.</p></details>
+<details><summary>Varför ser jag inget spår eller någon försening?</summary><p>Appen visar bara det som trafiktjänsterna lämnar ut. Saknas aktuella uppgifter visas tidtabellen.</p></details>
+<details><summary>Har alla resebolag förseningar för bussar?</summary><p>Nej. Västtrafik, Sörmlandstrafiken, Hallandstrafiken och länstrafiken i Jämtland, Västerbotten och Norrbotten har i dag bara tidtabell för bussarna. Tågen visas med aktuella uppgifter från Trafikverket.</p></details>
+<details><summary>Hur får jag påminnelser om min resa?</summary><p>Tryck på resan i appen så blir den din resa i dag. Tillåt notiser när appen frågar. Påminnelsen kommer en halvtimme innan du behöver gå och när det är dags. Rutan på låsskärmen visas de sista två timmarna. Du kan stänga av den under Liveaktiviteter i appens inställningar i iOS.</p></details>
+<details><summary>Varför kom notisen om förseningen sent?</summary><p>iOS bestämmer hur ofta appen får kolla i bakgrunden. Öppna appen eller titta på widgeten för det senaste läget.</p></details>
+<details><summary>Kan jag köpa biljett i appen?</summary><p>Nej. Pendlarkollen kan öppna resebolagets egen app eller webbplats, där du köper biljetten.</p></details>
+<details><summary>Hur får jag hjälp?</summary><p>Mejla <a href="mailto:hyvvez.dev@icloud.com?subject=Pendlarkollen">hyvvez.dev@icloud.com</a>.</p></details></div>
+<p class="small">Data från Trafiklab.se, Trafikverket och SL. Pendlarkollen är fristående och har ingen koppling till något trafikbolag.</p></div></div></section>
+
+</main>
+<footer class="foot"><div class="bands" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<div class="cols">
+<div><a class="brand" href="index.html">Hyvvez</a><p class="small">Erik Hyvönen, enskild firma, Sverige</p></div>
+<nav aria-label="Appar"><h2>Appar</h2><a href="pendlarkollen.html">Pendlarkollen</a><a href="crimpclock.html">Crimp Clock</a><a href="crimpclock-pro.html">Crimp Clock Pro</a></nav>
+<nav aria-label="Hjälp"><h2>Hjälp</h2><a href="kontakt.html">Kontakt</a><a href="pendlarkollen.html#support">Pendlarkollen, support</a><a href="crimpclock.html#support">Crimp Clock, support</a></nav>
+<nav aria-label="Villkor"><h2>Villkor</h2><a href="integritetspolicy.html">Integritetspolicy</a><a href="crimpclock-villkor.html">Villkor för Crimp Clock</a></nav>
 </div>
-<p>Du som pendlar slår ofta upp samma resa flera gånger om dagen, och måste byta riktning varje gång. Pendlarkollen visar resan direkt på hemskärmen och byter riktning själv. Hemma ser du resan till jobbet, och på jobbet ser du resan hem. Du ser när nästa avgång går, hur lång resan är och vilket tåg eller vilken buss det gäller. Där uppgifterna finns ser du också förseningar och spår. I appen kan du jämföra resorna och välja vad som är viktigast: att komma iväg först, vara framme först eller få kortast resa.</p>
-<p>Bocka för den resa du tänker ta, så påminner appen dig när det är dags att gå. Den hörs av om resan blir sen, ställs in eller byter spår, och resan syns på låsskärmen. Har du en hållplats till som du lika gärna går till, visas resorna därifrån i samma widget.</p>
-<h2>Funktioner</h2>
-<ul>
-<li>Byter riktning automatiskt efter var du är, eller efter klockslag om du inte vill dela din plats</li>
-<li>Visar förseningar, inställda avgångar och spår där uppgifterna finns</li>
-<li>Widgetar i tre storlekar på hemskärmen och i mindre format på låsskärmen</li>
-<li>Jämför resor och väljer den bästa efter din prioritering: går först, framme först eller kortast resa</li>
-<li>Dagens resa: påminnelse när det är dags att gå, notis om den blir sen, ställs in eller byter spår, och en ruta på låsskärmen</li>
-<li>En hållplats till som också duger, nära hemmet eller jobbet, med egen gångtid</li>
-<li>Flera pendlingar, till exempel två jobb, som växlar efter veckodag</li>
-<li>Egen bytestid, för hela resan eller för ett visst byte, med varning när ett byte är tajt</li>
-<li>Mellanwidgeten visar hela resvägen, med bytena, växelvis med spåret</li>
-<li>Söker resor med tåg och buss i hela Sverige</li>
-<li>Finns på svenska, engelska, danska och tyska</li>
-</ul>
-<div class="shots">
-<figure><img src="bilder/pendlarkollen-3-stor-widget.jpg" alt="Stor widget med fem resor mot Malmö C" width="603" height="1311" loading="lazy"><figcaption>Stor widget</figcaption></figure>
-<figure><img src="bilder/pendlarkollen-4-appen.jpg" alt="Appen visar att bästa resan till Malmö C går om 19 minuter" width="603" height="1311" loading="lazy"><figcaption>Appen jämför resorna</figcaption></figure>
-</div>
-<div class="shots">
-<figure><img src="bilder/pendlarkollen-5-lasskarm.jpg" alt="Låsskärmen visar dagens resa: gå senast 21:58, tåget går 22:06 från spår 3a" width="603" height="1311" loading="lazy"><figcaption>Dagens resa på låsskärmen</figcaption></figure>
-<figure><img src="bilder/pendlarkollen-6-extra-hallplats.jpg" alt="Widget där resorna från en extra hållplats, Helsingborg C, är märkta med en nål och hållplatsens namn" width="603" height="1311" loading="lazy"><figcaption>En hållplats till som också duger</figcaption></figure>
-</div>
-<h2>Plattformar och pris</h2>
-<table>
-<tr><td>iPhone</td><td>iOS 18 eller senare</td></tr>
-<tr><td>iPad</td><td>iPadOS 18 eller senare</td></tr>
-<tr><td>Widget</td><td>Hemskärmen och låsskärmen</td></tr>
-<tr><td>Mac</td><td>Planerad</td></tr>
-<tr><td>Pris</td><td>Engångsköp, 29 kr. Ingen prenumeration, inga köp i appen och ingen reklam. Säljs först bara i Sverige.</td></tr>
-</table>
-<h2 id="tackning">Täckning</h2>
-<p>Pendlarkollen söker resor med tåg och buss i alla Sveriges län. Hur mycket aktuell information du får beror på vad trafikbolaget lämnar ut.</p>
-<table>
-<tr><td>Förseningar och inställt för både tåg och buss</td><td>Skåne, Stockholm (SL), Uppsala, Östergötland, Jönköping, Kronoberg, Kalmar, Gotland (buss), Blekinge, Värmland, Örebro, Västmanland, Dalarna, Gävleborg och Västernorrland</td></tr>
-<tr><td>Förseningar och inställt för tåg, bussar enligt tidtabell</td><td>Västra Götaland, Södermanland, Halland, Jämtland, Västerbotten och Norrbotten</td></tr>
-<tr><td>Spår och lägen</td><td>Där trafikbolaget eller Trafikverket lämnar uppgiften</td></tr>
-</table>
-<p>Uppgifterna kommer från Trafiklab.se och Trafikverket. Saknas aktuella uppgifter för en resa visas tidtabellen.</p>
-<h2>Integritet</h2>
-<p>Pendlarkollen samlar inte in någon data om dig. Den har inget konto, ingen reklam, ingen spårning och inget analysverktyg. Platsen är frivillig och används bara på enheten. Läs mer i <a href="integritetspolicy.html#pendlarkollen">integritetspolicyn</a>.</p>
-<h2 id="support">Vanliga frågor och support</h2>
-<dl>
-<dt>Varför visar widgeten fel riktning?</dt>
-<dd>Kontrollera att både appen och widgeten får använda din plats. Utan plats byter widgeten riktning efter klockslag. Bytet kan också ta några minuter, eftersom iOS bestämmer när widgetar uppdateras.</dd>
-<dt>Varför ser jag inget spår eller någon försening?</dt>
-<dd>Appen visar bara det som trafiktjänsterna lämnar ut. Saknas aktuella uppgifter visas tidtabellen.</dd>
-<dt>Har alla resebolag förseningar för bussar?</dt>
-<dd>Nej. Västtrafik, Sörmlandstrafiken, Hallandstrafiken och länstrafiken i Jämtland, Västerbotten och Norrbotten har i dag bara tidtabell för bussarna. Tågen visas med aktuella uppgifter från Trafikverket.</dd>
-<dt>Hur får jag påminnelser om min resa?</dt>
-<dd>Tryck på resan i appen så blir den din resa i dag. Tillåt notiser när appen frågar. Påminnelsen kommer en halvtimme innan du behöver gå och när det är dags. Rutan på låsskärmen visas de sista två timmarna. Du kan stänga av den under Liveaktiviteter i appens inställningar i iOS.</dd>
-<dt>Varför kom notisen om förseningen sent?</dt>
-<dd>iOS bestämmer hur ofta appen får kolla i bakgrunden. Öppna appen eller titta på widgeten för det senaste läget.</dd>
-<dt>Kan jag köpa biljett i appen?</dt>
-<dd>Nej. Pendlarkollen kan öppna resebolagets egen app eller webbplats, där du köper biljetten.</dd>
-<dt>Hur får jag hjälp?</dt>
-<dd>Mejla <a href="mailto:hyvvez.dev@icloud.com?subject=Pendlarkollen">hyvvez.dev@icloud.com</a>.</dd>
-</dl>
-<p class="muted">Data från Trafiklab.se, Trafikverket och SL. Pendlarkollen är fristående och har ingen koppling till något trafikbolag.</p>
-</main><footer>© 2026 Hyvvez · Erik Hyvönen, enskild firma · <a href="kontakt.html">hyvvez.dev@icloud.com</a></footer></body></html>
+<div class="legal"><p>© 2026 Hyvvez · Erik Hyvönen, enskild firma · <a href="mailto:hyvvez.dev@icloud.com">hyvvez.dev@icloud.com</a></p><p>Apple, iPhone, iPad och Apple Watch är varumärken som tillhör Apple Inc., registrerade i USA och andra länder. App Store är ett tjänstemärke som tillhör Apple Inc.</p></div>
+</footer>
+</body>
+</html>
