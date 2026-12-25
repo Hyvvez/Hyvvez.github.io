@@ -99,21 +99,7 @@ main:focus{outline:0}
 .title{margin-bottom:clamp(32px,5vw,72px)}
 
 /* Riktningsväxlaren: två radioknappar, ingen JavaScript */
-.flip{border:0;padding:0;margin:0;display:grid;gap:26px;justify-items:center}
-.flip legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
-.seg{display:grid;grid-template-columns:1fr 1fr;background:#ffffff26;border-radius:28px;padding:4px;position:relative}
-.seg::before{content:"";position:absolute;inset:4px 50% 4px 4px;border-radius:24px;background:#fff;transition:translate .45s cubic-bezier(.3,1.2,.4,1)}
-.flip:has(#jobbet:checked) .seg::before{translate:100% 0}
-.seg label{position:relative;min-height:48px;min-width:124px;padding:0 20px;display:grid;place-items:center;font-weight:600;cursor:pointer;color:#fff;transition:color .25s}
-.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
-.seg label:has(:checked){color:#0d1220}
-.seg label:has(:focus-visible){outline:3px solid #fff;outline-offset:3px;border-radius:26px}
-.seg input:focus-visible{outline:0}
-.cards{display:grid;width:min(640px,100%)}
-.cards figure{grid-area:1/1;transition:opacity .35s,translate .5s cubic-bezier(.2,.9,.25,1),visibility .35s}
-.cards figcaption{text-align:center;margin-top:22px;font-size:var(--lead)}
-.flip:not(:has(#jobbet:checked)) .cards figure:last-child{opacity:0;visibility:hidden;translate:60px 0}
-.flip:has(#jobbet:checked) .cards figure:first-child{opacity:0;visibility:hidden;translate:-60px 0}
+.hero .duo>.wid{justify-self:center;max-width:640px}
 
 /* Produktsidor */
 .hero{padding:clamp(20px,4vh,56px) var(--side) var(--air)}
@@ -272,7 +258,7 @@ h2+.lead,.hero h1+.lead,.warn .lead{margin-top:var(--gap)}
 .wid.m{border-radius:9.6%/20.4%}
 .wid.l{border-radius:9.6%/9.2%}
 .wid.s{border-radius:8.4%/30.8%}
-.flip .wid,.night .wid{box-shadow:none}
+.hero .duo>.wid,.night .wid{box-shadow:none}
 .late{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
 .late .wid{justify-self:end;max-width:600px}
 .night{background:#0a1430}
@@ -490,6 +476,8 @@ html:has(>body>.top.green){background:var(--green)}
   @media(max-width:820px){
     .hold{height:155svh}
     .scene{grid-template-rows:auto minmax(0,1fr)}
+  }
+  @media(max-width:600px){
     .tell{padding:24px var(--side) 20px}
     .tell h2{font-size:1.75rem}
     .tell ul{margin:14px 0 12px;font-size:1.125rem}.tell li{padding:.45em 0}
