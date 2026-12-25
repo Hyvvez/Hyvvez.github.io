@@ -1,4 +1,4 @@
-/* Hyvvez. Varje app har ett eget färgfält och en stor bild. Resten är lugnt. */
+/* Varje app har ett eget färgfält och en stor bild. Resten är lugnt. */
 @font-face{font-family:"Familjen Grotesk";src:url(typsnitt/familjen-grotesk.woff2) format("woff2");font-weight:400 700;font-display:swap}
 
 :root{
@@ -589,3 +589,10 @@ html:has(>body>.top.green){background:var(--green)}
   .row .ring{animation:ring 1.1s .45s cubic-bezier(.4,0,.2,1) both}
 }
 @media(min-width:821px){.shotted>.pic>.sheet{width:min(780px,100%)}}
+/* Namnet på en rad bredvid menyn, även på de smalaste telefonerna */
+.top .brand{white-space:nowrap}
+@media(max-width:430px){
+  .top{gap:12px}
+  .top .brand{font-size:clamp(1.0625rem,5.2vw,1.5rem)}
+  .top nav{gap:clamp(10px,3.6vw,16px);font-size:clamp(.8125rem,3.85vw,.9375rem)}
+}
