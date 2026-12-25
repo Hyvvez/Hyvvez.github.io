@@ -454,3 +454,5 @@ html:has(>body>.top.green){background:var(--green)}
   @media(max-width:820px){.staff li::before{animation-range:entry 0% cover 18%}}
 }}
 .shotnote{margin-top:20px}
+/* clip i stället för hidden: annars följer view() rutan och inte sidan. hidden står kvar för äldre webbläsare */
+.field,.row .field,.stage,.crop,.tile,.climb{overflow:clip}
