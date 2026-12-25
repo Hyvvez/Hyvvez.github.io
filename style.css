@@ -25,7 +25,7 @@
   --h3:clamp(1.4rem,1.2rem + .8vw,1.9rem);
   --lead:clamp(1.15rem,1.05rem + .55vw,1.5rem);
   --side:max(clamp(20px,4vw,64px),(100vw - 1440px)/2 + 64px);
-  --air:clamp(72px,8.5vw,124px);
+  --air:clamp(56px,7.4vw,108px);
   --gap:clamp(18px,2.2vw,34px);  /* rubrik till ingress */
 }
 @media(prefers-color-scheme:dark){:root{--bg:#0c0e14;--soft:#161a24;--ink:#f3f5fa;--muted:#a7aec0;--line:#2a3040;--link:#a4bdfb;--band2:var(--teal)}}
@@ -457,3 +457,79 @@ html:has(>body>.top.green){background:var(--green)}
 .shotnote{margin-top:20px}
 /* clip i stället för hidden: annars följer view() rutan och inte sidan. hidden står kvar för äldre webbläsare */
 .field,.row .field,.stage,.crop,.tile,.climb{overflow:clip}
+
+/* ===== Varv 4 (design) ===== */
+/* Pendlarkollen: hemskärmen står still och widgeten byter riktning medan man skrollar.
+   Utan stöd, eller med minskad rörelse, visas båda skärmarna under varandra. */
+.hold{background:#10152e;color:#fff}
+.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(100svh,1000px)}
+.tell{align-self:center;padding:var(--air) clamp(28px,5vw,80px) var(--air) var(--side)}
+.tell ul{list-style:none;margin:clamp(24px,3vw,44px) 0;padding:0;font:600 clamp(1.3rem,1rem + 1.1vw,2.1rem)/1.2 var(--head);letter-spacing:-.02em}
+.tell li{padding:.6em 0;border-top:1px solid #ffffff3d}
+.tell li:last-child{border-bottom:1px solid #ffffff3d}
+.tell b{font-weight:600;color:#a4bdfb}
+.tell p{color:#ffffffd1;max-width:34em}
+.screens{display:grid;grid-template-rows:1fr 1fr;gap:3px;position:relative}
+.screens{align-content:center}
+.screens img{width:100%;height:100%;aspect-ratio:1206/800;object-fit:cover;object-position:50% 0}
+@media(max-width:820px){
+  .scene{grid-template-columns:minmax(0,1fr);min-height:0}
+  .screens img{aspect-ratio:1206/760}
+  .tell{padding:40px var(--side) 36px}
+}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()) and (view-timeline-name:--hold){
+  .hold{height:230svh;view-timeline:--hold block}
+  .scene{position:sticky;top:0;height:100svh;min-height:0}
+  .screens{grid-template-rows:minmax(0,1fr)}
+  .screens img{grid-area:1/1;min-height:0;aspect-ratio:auto}
+  .screens img+img,.tell li{animation:show linear both;animation-timeline:--hold;animation-range:contain 47% contain 53%}
+  .tell li:first-child{animation-name:hide}
+  @keyframes show{from{opacity:var(--o,0)}}
+  @keyframes hide{to{opacity:var(--o,0)}}
+  .tell li{--o:.5}
+  @media(max-width:820px){
+    .hold{height:155svh}
+    .scene{grid-template-rows:auto minmax(0,1fr)}
+    .tell{padding:24px var(--side) 20px}
+    .tell h2{font-size:1.75rem}
+    .tell ul{margin:14px 0 12px;font-size:1.125rem}.tell li{padding:.45em 0}
+    .tell p{font-size:.9375rem;line-height:1.45}
+  }
+  /* För låga skärmar, till exempel en telefon på tvären: ingen låsning */
+  @media(max-height:560px){
+    .hold{height:auto}.scene{position:static;height:auto}.tell{padding-block:40px}
+    .screens{grid-template-rows:1fr 1fr}.screens img{grid-area:auto}
+    .screens img+img,.tell li{animation:none}
+  }
+}}
+/* Ett ögonblick per sida får nästan hela skärmen */
+@media(min-width:821px){
+  .shout,.climb,.thirty{min-height:min(92svh,960px);align-content:center}
+  .shout{display:grid}
+  .climb{display:grid;align-content:space-evenly}
+  .staff{--g:clamp(34px,4.5vw,68px)}
+  .split30>div{min-height:clamp(260px,46svh,520px)}
+}
+.shout h2{font-size:clamp(3rem,1rem + 8.4vw,9.4rem)}
+.app{box-shadow:0 0 0 1px #0d122014,0 40px 60px -14px #5a43004d}
+@media(max-width:820px){
+  .shout{min-height:78svh;display:grid;align-content:center}
+  .split30>div{min-height:46svh}
+  /* Tätare runt omkring */
+  .facts,.facts.four{grid-template-columns:1fr 1fr;gap:22px 18px}
+  .facts h3{font-size:1.125rem;hyphens:auto}
+  .facts p{font-size:.9375rem;line-height:1.45}
+  .trio.states>div,.trio.states>:first-child{grid-template-columns:minmax(0,1fr) 40%;grid-template-rows:auto;align-items:center;gap:20px;padding:22px var(--side)}
+  .states h2{align-self:center;font-size:1.4rem}
+  .states img,.states svg,.states .melt{align-self:center;width:100%;max-width:150px}
+  .states .watch{width:112px}
+  .shots img[src*="vikt"]{aspect-ratio:1/1.02;object-fit:cover;object-position:0 0}
+  .pick .crop img{aspect-ratio:1/1.18;object-fit:cover;object-position:0 0}
+  .more .lead2{gap:20px}
+  .pad{--air:48px}
+  .ways{font-size:1.3rem;margin:20px 0 18px}.ways li{padding:.4em 0}
+  .go{gap:28px}
+  .low{padding-block:40px}
+  .cols nav:first-of-type{grid-row:span 2}
+  .foot{padding-top:44px}.legal{margin-top:28px}
+}
