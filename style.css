@@ -183,7 +183,7 @@ main:has(>.field:last-child)+.foot .bands{display:none} /* samma färg skulle fl
 }
 @media(max-width:960px){
   .row{height:clamp(280px,40vh,440px)}
-  .row a{padding:16px}
+  .row a{padding:16px var(--side)}
   .row small{font-size:.8125rem}
 }
 @media(max-width:820px){
