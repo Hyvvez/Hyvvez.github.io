@@ -588,3 +588,4 @@ html:has(>body>.top.green){background:var(--green)}
   .row a:nth-child(5) svg{animation-delay:.32s}
   .row .ring{animation:ring 1.1s .45s cubic-bezier(.4,0,.2,1) both}
 }
+@media(min-width:821px){.shotted>.pic>.sheet{width:min(780px,100%)}}
