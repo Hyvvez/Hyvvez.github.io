@@ -571,7 +571,7 @@ html:has(>body>.top.green){background:var(--green)}
   .prog>figure:nth-of-type(1){grid-area:1/2/3/3;justify-self:end}
   .prog>figure:nth-of-type(2){align-self:end}
 }
-@media(max-width:820px){.prog{grid-template-columns:minmax(0,1fr)}.prog img[src*="vikt"]{aspect-ratio:1/1.2;object-fit:cover;object-position:0 0}}
+@media(max-width:820px){.prog{grid-template-columns:minmax(0,1fr)}.prog img[src*="vikt"]{aspect-ratio:1/1.18;object-fit:cover;object-position:0 0}}
 /* Startsidan: loggbladet säger något, och noterna går att läsa */
 .halves .coming{align-content:stretch;grid-template-rows:auto 1fr}
 .paper{justify-self:center;align-self:end;width:min(500px,100%);min-height:clamp(300px,27vw,400px);padding:clamp(28px,3vw,44px) 24px 28px clamp(76px,7vw,100px);color:#0d1220;font:600 clamp(2.1rem,1.2rem + 2.1vw,3.3rem)/1.02 var(--head);letter-spacing:-.03em;box-shadow:12px 12px 0 #8d2411;
