@@ -511,7 +511,7 @@ html:has(>body>.top.green){background:var(--green)}
   .states h2{align-self:center;font-size:1.4rem}
   .states img,.states svg,.states .melt{align-self:center;width:100%;max-width:150px}
   .states .watch{width:112px}
-  .shots img[src*="vikt"]{aspect-ratio:1/1.02;object-fit:cover;object-position:0 0}
+  .shots img[src*="vikt"]{aspect-ratio:1/.908;object-fit:cover;object-position:0 0}
   .pick .crop img{aspect-ratio:1/1.18;object-fit:cover;object-position:0 0}
   .more .lead2{gap:20px}
   .pad{--air:48px}
