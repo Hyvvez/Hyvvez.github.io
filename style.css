@@ -541,7 +541,8 @@ html:has(>body>.top.green){background:var(--green)}
 .first .lead{margin-top:var(--gap);color:#fff;max-width:24em}
 .first .tell{padding-top:0}
 .first .tell ul{margin-bottom:0}
-.first .tell b{color:#c3d3ff}
+.first .tell b{color:#fff}
+.first .tell li{--o:.65}
 @media(max-width:820px){
   .first .icon{display:none}
   .first .tell{padding:14px var(--side) 22px}
